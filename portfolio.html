@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCanvas | Full Stack Web Developer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Same head content as index.html -->
+
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="DevCanvas Logo" height="40"> DevCanvas
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1>My Portfolio</h1>
+                    <p class="lead">A showcase of my recent projects and work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="portfolio-filter text-center">
+                <button class="btn btn-outline-primary active" data-filter="all">All</button>
+                <button class="btn btn-outline-primary" data-filter="web">Web Development</button>
+                <button class="btn btn-outline-primary" data-filter="ecommerce">E-commerce</button>
+                <button class="btn btn-outline-primary" data-filter="mobile">Mobile Apps</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 portfolio-grid">
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <img src="financial.jpg" alt="Project 1" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Corporate Website</h3>
+                            <p>Modern responsive website for a financial services company.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project1">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <img src="ecommarce.png" alt="Project 2" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Online Store</h3>
+                            <p>E-commerce platform with custom checkout process.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project2">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <img src="custom-cms.jpg" alt="Project 3" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Blog Platform</h3>
+                            <p>Custom CMS for content creators.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="mobile">
+                    <div class="portfolio-card">
+                        <img src="workingtracking.jpg" alt="Project 4" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Fitness App</h3>
+                            <p>Mobile application with workout tracking.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project4">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <img src="membership.jpg" alt="Project 5" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Subscription Service</h3>
+                            <p>Membership platform with recurring payments.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project5">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <img src="dashboard.jpg" alt="Project 6" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h3>Dashboard UI</h3>
+                            <p>Analytics dashboard for SaaS product.</p>
+                            <a href="#" class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#project6">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div class="modal fade" id="project1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Corporate Website</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://via.placeholder.com/800x500" alt="Project 1" class="img-fluid mb-3">
+                    <p>A modern, responsive website built for a financial services company to showcase their services and attract new clients.</p>
+                    <h6>Technologies Used:</h6>
+                    <ul>
+                        <li>React.js</li>
+                        <li>Tailwind CSS</li>
+                        <li>Node.js backend</li>
+                        <li>MongoDB database</li>
+                    </ul>
+                    <h6>Key Features:</h6>
+                    <ul>
+                        <li>Interactive financial calculators</li>
+                        <li>Client portal integration</li>
+                        <li>SEO optimized content</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-outline-primary">Visit Live Site</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Other modals would follow similar structure -->
+
+    <!-- Client Logos -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Trusted By</h2>
+            <div class="row align-items-center">
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://via.placeholder.com/150x80" alt="Client 1" class="img-fluid client-logo">
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://via.placeholder.com/150x80" alt="Client 2" class="img-fluid client-logo">
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://via.placeholder.com/150x80" alt="Client 3" class="img-fluid client-logo">
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://via.placeholder.com/150x80" alt="Client 4" class="img-fluid client-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>DevCanvas</h5>
+                    <p>Full Stack Web Developer creating digital solutions that matter.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Home</a></li>
+                        <li><a href="about.html" class="text-white">About</a></li>
+                        <li><a href="services.html" class="text-white">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Connect</h5>
+                    <a href="#" class="text-white me-2"><i class="fab fa-github fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-twitter fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-facebook fa-2x"></i></a>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 DevCanvas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <!-- Firebase -->
+    <script type="module" src="js/firebase.js"></script>
+</body>
+
+</html>

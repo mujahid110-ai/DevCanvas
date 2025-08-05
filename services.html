@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCanvas | Full Stack Web Developer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="DevCanvas Logo" height="40"> DevCanvas
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Services Hero -->
+    <section class="services-hero py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1>My Services</h1>
+                    <p class="lead">Comprehensive web development solutions tailored to your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-laptop-code fa-3x mb-3"></i>
+                        <h3>Custom Web Development</h3>
+                        <p>Bespoke websites and web applications built from scratch to meet your specific requirements.</p>
+                        <ul>
+                            <li>Single Page Applications (SPAs)</li>
+                            <li>Progressive Web Apps (PWAs)</li>
+                            <li>Custom CMS Solutions</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-mobile-alt fa-3x mb-3"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first approach ensuring your site looks and works perfectly on all devices.</p>
+                        <ul>
+                            <li>Cross-browser Compatibility</li>
+                            <li>Performance Optimization</li>
+                            <li>Accessibility Compliance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-shopping-cart fa-3x mb-3"></i>
+                        <h3>E-commerce Solutions</h3>
+                        <p>Online stores that convert visitors into customers with seamless shopping experiences.</p>
+                        <ul>
+                            <li>WooCommerce, Shopify</li>
+                            <li>Custom Payment Gateways</li>
+                            <li>Inventory Management</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-server fa-3x mb-3"></i>
+                        <h3>API Development</h3>
+                        <p>Robust backend services to power your applications and integrations.</p>
+                        <ul>
+                            <li>RESTful API Design</li>
+                            <li>GraphQL Endpoints</li>
+                            <li>Database Architecture</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-search fa-3x mb-3"></i>
+                        <h3>SEO Optimization</h3>
+                        <p>Improve your search engine rankings and online visibility.</p>
+                        <ul>
+                            <li>Technical SEO Audits</li>
+                            <li>Content Strategy</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-detail-card">
+                        <i class="fas fa-tools fa-3x mb-3"></i>
+                        <h3>Maintenance & Support</h3>
+                        <p>Ongoing support to keep your website secure and up-to-date.</p>
+                        <ul>
+                            <li>Security Updates</li>
+                            <li>Bug Fixes</li>
+                            <li>Feature Enhancements</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Pricing Options</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="pricing-card">
+                        <h3>Basic</h3>
+                        <div class="price">$999</div>
+                        <ul>
+                            <li>5 Page Website</li>
+                            <li>Responsive Design</li>
+                            <li>Basic SEO</li>
+                            <li>1 Month Support</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card featured">
+                        <div class="badge">Popular</div>
+                        <h3>Standard</h3>
+                        <div class="price">$2,499</div>
+                        <ul>
+                            <li>Up to 10 Pages</li>
+                            <li>Custom Design</li>
+                            <li>Advanced SEO</li>
+                            <li>3 Months Support</li>
+                            <li>CMS Integration</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card">
+                        <h3>Premium</h3>
+                        <div class="price">$4,999+</div>
+                        <ul>
+                            <li>Unlimited Pages</li>
+                            <li>Custom Web Application</li>
+                            <li>E-commerce Solutions</li>
+                            <li>6 Months Support</li>
+                            <li>API Development</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p>Need something different? <a href="contact.html">Contact me</a> for a custom quote.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">My Development Process</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Discovery</h3>
+                    <p>Understanding your goals, audience, and requirements.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Planning</h3>
+                    <p>Creating project roadmap, architecture, and timelines.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Design</h3>
+                    <p>Crafting user interfaces and experience flows.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Development</h3>
+                    <p>Building the solution with clean, maintainable code.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Testing</h3>
+                    <p>Ensuring quality across devices and use cases.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h3>Launch</h3>
+                    <p>Deploying and monitoring the live solution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+
+    <footer class="py-4 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>DevCanvas</h5>
+                    <p>Full Stack Web Developer creating digital solutions that matter.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Home</a></li>
+                        <li><a href="about.html" class="text-white">About</a></li>
+                        <li><a href="services.html" class="text-white">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Connect</h5>
+                    <a href="#" class="text-white me-2"><i class="fab fa-github fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-twitter fa-2x"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-facebook fa-2x"></i></a>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 DevCanvas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <!-- Firebase -->
+    <script type="module" src="js/firebase.js"></script>
+
+</body>
+
+</html>
